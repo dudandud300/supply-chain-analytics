@@ -1,0 +1,6 @@
+market,n_orders,n_late,late_pct,avg_planned_days,avg_actual_days
+Africa,3689,2086.0,56.55,2.95,3.5
+Europe,17763,10199.0,57.42,2.93,3.5
+LATAM,16414,9339.0,56.9,2.95,3.5
+Pacific Asia,16853,9720.0,57.68,2.93,3.51
+USCA,8178,4704.0,57.52,2.92,3.5

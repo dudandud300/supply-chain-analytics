@@ -1,0 +1,21 @@
+shipping_mode,market,n_orders,n_late,late_pct,avg_planned_days,avg_actual_days
+First Class,Africa,536,536.0,100.0,1.0,2.0
+First Class,Europe,2753,2753.0,100.0,1.0,2.0
+First Class,LATAM,2498,2498.0,100.0,1.0,2.0
+First Class,Pacific Asia,2543,2543.0,100.0,1.0,2.0
+First Class,USCA,1272,1272.0,100.0,1.0,2.0
+Same Day,Africa,223,105.0,47.09,0.0,0.47
+Same Day,Europe,949,457.0,48.16,0.0,0.48
+Same Day,LATAM,870,442.0,50.8,0.0,0.51
+Same Day,Pacific Asia,918,440.0,47.93,0.0,0.48
+Same Day,USCA,447,204.0,45.64,0.0,0.46
+Second Class,Africa,685,551.0,80.44,2.0,3.99
+Second Class,Europe,3459,2773.0,80.17,2.0,4.01
+Second Class,LATAM,3160,2510.0,79.43,2.0,4.0
+Second Class,Pacific Asia,3338,2680.0,80.29,2.0,4.0
+Second Class,USCA,1614,1289.0,79.86,2.0,4.0
+Standard Class,Africa,2245,894.0,39.82,4.0,4.0
+Standard Class,Europe,10602,4216.0,39.77,4.0,3.99
+Standard Class,LATAM,9886,3889.0,39.34,4.0,3.98
+Standard Class,Pacific Asia,10054,4057.0,40.35,4.0,4.01
+Standard Class,USCA,4845,1939.0,40.02,4.0,4.0
