@@ -1,11 +1,10 @@
-# DataCo Supply Chain. Анатомия задержек отправки
+# DataCo Supply Chain. Задержки отправки заказов
 
-Ноутбук оценивает частоту, продолжительность и число поздних отправок, сравнивает Same Day и Standard Class по рынкам и проверяет, можно ли предсказать задержку при оформлении заказа.
+1. Поместите учебную базу `dataco.duckdb` в папку `data/`. [Как получить данные](data/README.md)
+2. Откройте терминал в папке проекта. В окружении Python 3.12 выполните `python -m pip install -r requirements.txt`.
+3. Запустите `python -m jupyterlab`, откройте [analysis.ipynb](analysis.ipynb) и выберите ядро того же окружения.
+4. Выберите **Kernel > Restart Kernel and Run All Cells**. Ноутбук открывает базу в режиме чтения.
 
-1. Поместите `dataco.duckdb` в папку `data`. Откройте `analysis.ipynb` из каталога проекта.
-2. Для повторения первоначальной конфигурации в Python 3.13 установите зависимости: `python -m pip install jupyterlab ipykernel duckdb==2.0.1 pandas==2.2.3 numpy==2.3.5 matplotlib==3.10.8 seaborn==0.13.2 scipy==1.17.0 statsmodels==0.14.6 scikit-learn==1.8.0 shap==0.54.1`.
-3. Откройте терминал в папке проекта и выполните `python -m jupyterlab`. Откройте ноутбук и выберите ядро того же окружения.
-4. В меню **Kernel** выберите **Restart Kernel and Run All Cells**. Ноутбук открывает базу в режиме чтения и выполняет анализ сверху вниз.
-5. Последняя кодовая ячейка завершает экспорт в `output/`. В папке будут две витрины (`orders.parquet`, `order_categories.parquet`) и 12 CSV-таблиц. Оценки разрыва между классами по рынкам записываются в `same_day_standard_gaps.csv`, метрики моделей по пяти разбиениям в `forest_cv.csv`, вклады признаков в `shap_groups.csv`.
+В папке `output/` появятся две витрины Parquet и 12 сводных таблиц CSV. Файл [forest_cv.csv](output/forest_cv.csv) содержит метрики трех прогнозов на пяти разбиениях обучающей выборки. В [same_day_standard_gaps.csv](output/same_day_standard_gaps.csv) приведены различия между Same Day и Standard Class по рынкам, а в [shap_groups.csv](output/shap_groups.csv) приведены вклады групп признаков в прогноз случайного леса.
 
-При проверке использованы Python 3.12, pandas 2.2.3, NumPy 2.3.5, DuckDB 2.0.1, SciPy 1.17.0, Statsmodels 0.15.0, Scikit-learn 1.8.0, SHAP 0.54.1, Matplotlib 3.10.8 и Seaborn 0.13.2. Для проверки SHAP расчет распределен по семи частям тестовой выборки. В исходном ноутбуке расчет идет последовательно.
+Для просмотра сводных результатов без исходной базы можно открыть [summary.sqlite](data/summary.sqlite). Эта база собрана отдельно из 12 CSV и не перезаписывается при запуске ноутбука.
